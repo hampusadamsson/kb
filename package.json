@@ -75,12 +75,12 @@
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.2.4",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.2",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.3",
-    "oxlint": "^1.96.0",
-    "prettier": "^3.10.1",
+    "lint-staged": "^17.7.0",
+    "oxlint": "^1.98.0",
+    "prettier": "^3.10.3",
     "typescript": "^7.0.2",
     "vitest": "^5.0.5"
   },
